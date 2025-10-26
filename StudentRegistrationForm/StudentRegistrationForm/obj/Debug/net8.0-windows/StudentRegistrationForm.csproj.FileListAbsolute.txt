@@ -1,0 +1,16 @@
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\net8.0-windows\StudentRegistrationForm.exe
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\net8.0-windows\StudentRegistrationForm.deps.json
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\net8.0-windows\StudentRegistrationForm.runtimeconfig.json
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\net8.0-windows\StudentRegistrationForm.dll
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\net8.0-windows\StudentRegistrationForm.pdb
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.frmRegistration.resources
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.csproj.GenerateResource.cache
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.GeneratedMSBuildEditorConfig.editorconfig
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.AssemblyInfoInputs.cache
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.AssemblyInfo.cs
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.csproj.CoreCompileInputs.cache
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.dll
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\refint\StudentRegistrationForm.dll
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.pdb
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\StudentRegistrationForm.genruntimeconfig.cache
+D:\WinFormApp_MyProject\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\net8.0-windows\ref\StudentRegistrationForm.dll
